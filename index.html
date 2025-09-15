@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeu Pierre, Papier, Ciseaux</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Conteneur principal pour un design centré -->
+    <div class="container">
+        <h1>Pierre, Papier, Ciseaux</h1>
+        <p class="subtitle">Fais ton choix et défie l'ordinateur !</p>
+
+        <!-- Zone d'affichage du résultat -->
+        <div class="result">
+            <p id="result-text">Prête à jouer ? Choisis une option !</p>
+            <p id="score">Score : Toi <span id="player-score">0</span> - <span id="computer-score">0</span> Ordinateur</p>
+        </div>
+
+        <!-- Boutons de choix -->
+        <div class="choices">
+            <button class="choice-btn" data-choice="pierre">Pierre</button>
+            <button class="choice-btn" data-choice="papier">Papier</button>
+            <button class="choice-btn" data-choice="ciseaux">Ciseaux</button>
+        </div>
+
+        <!-- Bouton pour réinitialiser -->
+        <button class="reset-btn">Recommencer</button>
+    </div>
+
+    <footer><script src="script.js"></script></footer>
+</body>
+</html>
